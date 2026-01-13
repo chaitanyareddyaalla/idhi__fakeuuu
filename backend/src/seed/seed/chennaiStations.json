@@ -1,0 +1,122 @@
+[
+  {
+    "stationCode": "CBE",
+    "stationName": "Chennai Beach",
+    "coordinates": [80.2811, 13.1547],
+    "junction": false,
+    "terminal": true,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "EGMORE",
+    "stationName": "Egmore",
+    "coordinates": [80.2431, 13.1625],
+    "junction": true,
+    "terminal": false,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "PARK",
+    "stationName": "Park",
+    "coordinates": [80.2501, 13.1687],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "PERAMBUR",
+    "stationName": "Perambur",
+    "coordinates": [80.2789, 13.1912],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": false
+  },
+  {
+    "stationCode": "VYASARPADI",
+    "stationName": "Vyasarpadi",
+    "coordinates": [80.2849, 13.2001],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": false
+  },
+  {
+    "stationCode": "TAMBARAM",
+    "stationName": "Tambaram",
+    "coordinates": [80.1261, 12.9237],
+    "junction": true,
+    "terminal": true,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "TIRUPITANI",
+    "stationName": "Tirupitani",
+    "coordinates": [80.1422, 12.9389],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": false
+  },
+  {
+    "stationCode": "CHENGALPATTU",
+    "stationName": "Chengalpattu",
+    "coordinates": [79.9631, 12.6786],
+    "junction": true,
+    "terminal": true,
+    "metroConnect": false
+  },
+  {
+    "stationCode": "ALANDUR",
+    "stationName": "Alandur",
+    "coordinates": [80.1579, 13.0009],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "MAMBALAM",
+    "stationName": "Mambalam",
+    "coordinates": [80.2239, 13.0288],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "KANCHIPURAM",
+    "stationName": "Kanchipuram",
+    "coordinates": [79.7063, 12.8380],
+    "junction": true,
+    "terminal": true,
+    "metroConnect": false
+  },
+  {
+    "stationCode": "CLAPHAM",
+    "stationName": "Clapham",
+    "coordinates": [80.1834, 13.0652],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": false
+  },
+  {
+    "stationCode": "MADRAS CENTRAL",
+    "stationName": "Madras Central",
+    "coordinates": [80.2417, 13.1269],
+    "junction": true,
+    "terminal": true,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "NUNGAMBAKKAM",
+    "stationName": "Nungambakkam",
+    "coordinates": [80.2299, 13.0607],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": true
+  },
+  {
+    "stationCode": "KODAMBAKKAM",
+    "stationName": "Kodambakkam",
+    "coordinates": [80.2108, 13.0461],
+    "junction": false,
+    "terminal": false,
+    "metroConnect": false
+  }
+]

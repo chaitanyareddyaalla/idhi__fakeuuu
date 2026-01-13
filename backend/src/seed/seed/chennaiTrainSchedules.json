@@ -1,0 +1,342 @@
+[
+  {
+    "trainNumber": "36022",
+    "trainName": "Chennai Beach - Tambaram Fast",
+    "direction": "DOWN",
+    "type": "FAST",
+    "runsOn": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+    "stops": [
+      {
+        "stationCode": "CBE",
+        "stationName": "Chennai Beach",
+        "arrivalTime": "0530",
+        "departureTime": "0530",
+        "stopNumber": 1,
+        "distanceKm": 0
+      },
+      {
+        "stationCode": "EGMORE",
+        "stationName": "Egmore",
+        "arrivalTime": "0540",
+        "departureTime": "0542",
+        "stopNumber": 2,
+        "distanceKm": 2.5
+      },
+      {
+        "stationCode": "PARK",
+        "stationName": "Park",
+        "arrivalTime": "0550",
+        "departureTime": "0552",
+        "stopNumber": 3,
+        "distanceKm": 4.2
+      },
+      {
+        "stationCode": "MADRAS CENTRAL",
+        "stationName": "Madras Central",
+        "arrivalTime": "0558",
+        "departureTime": "0600",
+        "stopNumber": 4,
+        "distanceKm": 6.1
+      },
+      {
+        "stationCode": "NUNGAMBAKKAM",
+        "stationName": "Nungambakkam",
+        "arrivalTime": "0610",
+        "departureTime": "0612",
+        "stopNumber": 5,
+        "distanceKm": 8.3
+      },
+      {
+        "stationCode": "CLAPHAM",
+        "stationName": "Clapham",
+        "arrivalTime": "0620",
+        "departureTime": "0622",
+        "stopNumber": 6,
+        "distanceKm": 10.5
+      },
+      {
+        "stationCode": "MAMBALAM",
+        "stationName": "Mambalam",
+        "arrivalTime": "0630",
+        "departureTime": "0632",
+        "stopNumber": 7,
+        "distanceKm": 12.7
+      },
+      {
+        "stationCode": "ALANDUR",
+        "stationName": "Alandur",
+        "arrivalTime": "0645",
+        "departureTime": "0647",
+        "stopNumber": 8,
+        "distanceKm": 15.9
+      },
+      {
+        "stationCode": "TAMBARAM",
+        "stationName": "Tambaram",
+        "arrivalTime": "0700",
+        "departureTime": "0700",
+        "stopNumber": 9,
+        "distanceKm": 18.5
+      }
+    ]
+  },
+  {
+    "trainNumber": "36023",
+    "trainName": "Tambaram - Chennai Beach Fast",
+    "direction": "UP",
+    "type": "FAST",
+    "runsOn": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+    "stops": [
+      {
+        "stationCode": "TAMBARAM",
+        "stationName": "Tambaram",
+        "arrivalTime": "0715",
+        "departureTime": "0715",
+        "stopNumber": 1,
+        "distanceKm": 0
+      },
+      {
+        "stationCode": "ALANDUR",
+        "stationName": "Alandur",
+        "arrivalTime": "0730",
+        "departureTime": "0732",
+        "stopNumber": 2,
+        "distanceKm": 2.6
+      },
+      {
+        "stationCode": "MAMBALAM",
+        "stationName": "Mambalam",
+        "arrivalTime": "0745",
+        "departureTime": "0747",
+        "stopNumber": 3,
+        "distanceKm": 5.8
+      },
+      {
+        "stationCode": "CLAPHAM",
+        "stationName": "Clapham",
+        "arrivalTime": "0755",
+        "departureTime": "0757",
+        "stopNumber": 4,
+        "distanceKm": 8
+      },
+      {
+        "stationCode": "NUNGAMBAKKAM",
+        "stationName": "Nungambakkam",
+        "arrivalTime": "0805",
+        "departureTime": "0807",
+        "stopNumber": 5,
+        "distanceKm": 10.2
+      },
+      {
+        "stationCode": "MADRAS CENTRAL",
+        "stationName": "Madras Central",
+        "arrivalTime": "0817",
+        "departureTime": "0819",
+        "stopNumber": 6,
+        "distanceKm": 12.4
+      },
+      {
+        "stationCode": "PARK",
+        "stationName": "Park",
+        "arrivalTime": "0827",
+        "departureTime": "0829",
+        "stopNumber": 7,
+        "distanceKm": 14.3
+      },
+      {
+        "stationCode": "EGMORE",
+        "stationName": "Egmore",
+        "arrivalTime": "0837",
+        "departureTime": "0839",
+        "stopNumber": 8,
+        "distanceKm": 16.1
+      },
+      {
+        "stationCode": "CBE",
+        "stationName": "Chennai Beach",
+        "arrivalTime": "0850",
+        "departureTime": "0850",
+        "stopNumber": 9,
+        "distanceKm": 18.5
+      }
+    ]
+  },
+  {
+    "trainNumber": "36024",
+    "trainName": "Chennai Beach - Chengalpattu Slow",
+    "direction": "DOWN",
+    "type": "SLOW",
+    "runsOn": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+    "stops": [
+      {
+        "stationCode": "CBE",
+        "stationName": "Chennai Beach",
+        "arrivalTime": "0630",
+        "departureTime": "0630",
+        "stopNumber": 1,
+        "distanceKm": 0
+      },
+      {
+        "stationCode": "EGMORE",
+        "stationName": "Egmore",
+        "arrivalTime": "0645",
+        "departureTime": "0647",
+        "stopNumber": 2,
+        "distanceKm": 2.5
+      },
+      {
+        "stationCode": "PARK",
+        "stationName": "Park",
+        "arrivalTime": "0655",
+        "departureTime": "0657",
+        "stopNumber": 3,
+        "distanceKm": 4.2
+      },
+      {
+        "stationCode": "PERAMBUR",
+        "stationName": "Perambur",
+        "arrivalTime": "0710",
+        "departureTime": "0712",
+        "stopNumber": 4,
+        "distanceKm": 6.8
+      },
+      {
+        "stationCode": "VYASARPADI",
+        "stationName": "Vyasarpadi",
+        "arrivalTime": "0725",
+        "departureTime": "0727",
+        "stopNumber": 5,
+        "distanceKm": 9.2
+      },
+      {
+        "stationCode": "MAMBALAM",
+        "stationName": "Mambalam",
+        "arrivalTime": "0745",
+        "departureTime": "0747",
+        "stopNumber": 6,
+        "distanceKm": 12.7
+      },
+      {
+        "stationCode": "ALANDUR",
+        "stationName": "Alandur",
+        "arrivalTime": "0800",
+        "departureTime": "0802",
+        "stopNumber": 7,
+        "distanceKm": 15.9
+      },
+      {
+        "stationCode": "TAMBARAM",
+        "stationName": "Tambaram",
+        "arrivalTime": "0820",
+        "departureTime": "0822",
+        "stopNumber": 8,
+        "distanceKm": 18.5
+      },
+      {
+        "stationCode": "TIRUPITANI",
+        "stationName": "Tirupitani",
+        "arrivalTime": "0835",
+        "departureTime": "0837",
+        "stopNumber": 9,
+        "distanceKm": 20.2
+      },
+      {
+        "stationCode": "CHENGALPATTU",
+        "stationName": "Chengalpattu",
+        "arrivalTime": "0900",
+        "departureTime": "0900",
+        "stopNumber": 10,
+        "distanceKm": 30.1
+      }
+    ]
+  },
+  {
+    "trainNumber": "36025",
+    "trainName": "Chengalpattu - Chennai Beach Slow",
+    "direction": "UP",
+    "type": "SLOW",
+    "runsOn": ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"],
+    "stops": [
+      {
+        "stationCode": "CHENGALPATTU",
+        "stationName": "Chengalpattu",
+        "arrivalTime": "0930",
+        "departureTime": "0930",
+        "stopNumber": 1,
+        "distanceKm": 0
+      },
+      {
+        "stationCode": "TIRUPITANI",
+        "stationName": "Tirupitani",
+        "arrivalTime": "0955",
+        "departureTime": "0957",
+        "stopNumber": 2,
+        "distanceKm": 9.9
+      },
+      {
+        "stationCode": "TAMBARAM",
+        "stationName": "Tambaram",
+        "arrivalTime": "1010",
+        "departureTime": "1012",
+        "stopNumber": 3,
+        "distanceKm": 11.6
+      },
+      {
+        "stationCode": "ALANDUR",
+        "stationName": "Alandur",
+        "arrivalTime": "1027",
+        "departureTime": "1029",
+        "stopNumber": 4,
+        "distanceKm": 14.2
+      },
+      {
+        "stationCode": "MAMBALAM",
+        "stationName": "Mambalam",
+        "arrivalTime": "1042",
+        "departureTime": "1044",
+        "stopNumber": 5,
+        "distanceKm": 17.4
+      },
+      {
+        "stationCode": "VYASARPADI",
+        "stationName": "Vyasarpadi",
+        "arrivalTime": "1060",
+        "departureTime": "1062",
+        "stopNumber": 6,
+        "distanceKm": 20.9
+      },
+      {
+        "stationCode": "PERAMBUR",
+        "stationName": "Perambur",
+        "arrivalTime": "1075",
+        "departureTime": "1077",
+        "stopNumber": 7,
+        "distanceKm": 23.3
+      },
+      {
+        "stationCode": "PARK",
+        "stationName": "Park",
+        "arrivalTime": "1090",
+        "departureTime": "1092",
+        "stopNumber": 8,
+        "distanceKm": 25.9
+      },
+      {
+        "stationCode": "EGMORE",
+        "stationName": "Egmore",
+        "arrivalTime": "1100",
+        "departureTime": "1102",
+        "stopNumber": 9,
+        "distanceKm": 27.6
+      },
+      {
+        "stationCode": "CBE",
+        "stationName": "Chennai Beach",
+        "arrivalTime": "1115",
+        "departureTime": "1115",
+        "stopNumber": 10,
+        "distanceKm": 30.1
+      }
+    ]
+  }
+]
